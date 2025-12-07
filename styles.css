@@ -1,0 +1,155 @@
+/*  General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Kanit", sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  color: #e74c3c; /* สีแดงสด */
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Labels */
+label {
+  font-size: 18px;
+  color: #2c3e50;
+  margin-top: 15px;
+  display: block;
+}
+
+/* Menu Item Container */
+.menu-item {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 6px;
+  background-color: #ecf0f1;
+  transition: background-color 0.3s ease;
+}
+
+.menu-item:hover {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.menu-item input {
+  margin-right: 15px;
+}
+
+/* Menu Option Labels */
+.menu-item label {
+  font-size: 16px;
+  color: #34495e;
+  cursor: pointer;
+}
+
+/* Dropdown and Input fields */
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+/* Button Styles */
+button {
+  background-color: #e74c3c;
+  color: white;
+  padding: 14px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #c0392b; /* Darker red */
+}
+
+/* Result Box */
+.result {
+  background-color: #f7f9f9;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.result h3 {
+  margin-bottom: 15px;
+  color: #e74c3c;
+}
+
+/* Result Text */
+.result p {
+  margin: 5px 0;
+}
+
+/* Summary Section */
+#orderSummary {
+  margin-top: 20px;
+  background-color: #dff0d8;
+  border: 1px solid #d6e9c6;
+  padding: 20px;
+  border-radius: 6px;
+  display: none;
+}
+
+#orderSummary h3 {
+  color: #3c763d;
+  font-size: 22px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .menu-item label {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
